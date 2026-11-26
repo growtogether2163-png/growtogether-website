@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Illustration of a WhatsApp business chat with a festive offer broadcast" font-family="Poppins, Arial, sans-serif"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B4DFF"/><stop offset="1" stop-color="#19D3F3"/></linearGradient>
+<linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19D3F3"/><stop offset="1" stop-color="#0B4DFF"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1A3F"/><stop offset="1" stop-color="#0B2F8F"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".8" r=".6"><stop offset="0" stop-color="#19D3F3" stop-opacity=".45"/><stop offset="1" stop-color="#19D3F3" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect width="600" height="450" rx="28" fill="url(#bg)"/>
+<rect width="600" height="450" rx="28" fill="url(#glow)"/>
+<g opacity=".08" stroke="#fff"><line x1="40" y1="0" x2="40" y2="450"/><line x1="80" y1="0" x2="80" y2="450"/><line x1="120" y1="0" x2="120" y2="450"/><line x1="160" y1="0" x2="160" y2="450"/><line x1="200" y1="0" x2="200" y2="450"/><line x1="240" y1="0" x2="240" y2="450"/><line x1="280" y1="0" x2="280" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/><line x1="360" y1="0" x2="360" y2="450"/><line x1="400" y1="0" x2="400" y2="450"/><line x1="440" y1="0" x2="440" y2="450"/><line x1="480" y1="0" x2="480" y2="450"/><line x1="520" y1="0" x2="520" y2="450"/><line x1="560" y1="0" x2="560" y2="450"/><line x1="0" y1="40" x2="600" y2="40"/><line x1="0" y1="80" x2="600" y2="80"/><line x1="0" y1="120" x2="600" y2="120"/><line x1="0" y1="160" x2="600" y2="160"/><line x1="0" y1="200" x2="600" y2="200"/><line x1="0" y1="240" x2="600" y2="240"/><line x1="0" y1="280" x2="600" y2="280"/><line x1="0" y1="320" x2="600" y2="320"/><line x1="0" y1="360" x2="600" y2="360"/><line x1="0" y1="400" x2="600" y2="400"/><line x1="0" y1="440" x2="600" y2="440"/></g>
+<g filter="url(#sh)">
+ <rect x="170" y="36" width="260" height="390" rx="30" fill="#0A1A3F" stroke="#fff" stroke-width="6"/>
+ <rect x="184" y="58" width="232" height="350" rx="18" fill="#ECE5DD"/>
+ <path d="M184 76a18 18 0 0 1 18-18h196a18 18 0 0 1 18 18v28H184z" fill="#075E54"/>
+ <circle cx="210" cy="84" r="13" fill="url(#g)"/><text x="232" y="82" font-size="12" font-weight="700" fill="#fff">Your Brand</text><text x="232" y="96" font-size="9" fill="#CDEFE6">Business account ✓</text>
+ <rect x="198" y="118" width="170" height="104" rx="12" fill="#fff"/>
+ <rect x="206" y="126" width="154" height="58" rx="8" fill="url(#g)"/><text x="283" y="153" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">FESTIVE OFFER</text><text x="283" y="172" text-anchor="middle" font-size="10" fill="#fff">Limited time</text>
+ <rect x="206" y="192" width="120" height="7" rx="3.5" fill="#0A1A3F"/><rect x="206" y="205" width="90" height="6" rx="3" fill="#B8C4E6"/>
+ <rect x="198" y="228" width="170" height="30" rx="10" fill="#fff"/><text x="283" y="248" text-anchor="middle" font-size="11" font-weight="700" fill="#0B4DFF">View catalogue</text>
+ <rect x="262" y="272" width="140" height="40" rx="12" fill="#DCF8C6"/><rect x="274" y="284" width="100" height="7" rx="3.5" fill="#0A1A3F" opacity=".7"/><rect x="274" y="297" width="70" height="6" rx="3" fill="#0A1A3F" opacity=".35"/>
+ <path d="M382 302l4 4 7-8M388 302l4 4 7-8" stroke="#34B7F1" stroke-width="2" fill="none"/>
+ <rect x="198" y="322" width="150" height="40" rx="12" fill="#fff"/><rect x="210" y="334" width="110" height="7" rx="3.5" fill="#0A1A3F" opacity=".7"/><rect x="210" y="347" width="60" height="6" rx="3" fill="#0A1A3F" opacity=".35"/>
+ <rect x="198" y="374" width="170" height="24" rx="12" fill="#fff"/><circle cx="388" cy="386" r="13" fill="#25D366"/><path d="M383 386h10M389 381l5 5-5 5" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g>
+<g filter="url(#sh)"><rect x="30" y="120" width="160" height="60" rx="16" fill="#fff"/>
+ <circle cx="58" cy="150" r="15" fill="#25D366"/><path d="M52 150l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <text x="82" y="146" font-size="13" font-weight="700" fill="#0A1A3F">Opt-in list</text><text x="82" y="163" font-size="10" fill="#6B7594">Permission-based</text></g>
+<g filter="url(#sh)"><rect x="440" y="250" width="130" height="60" rx="16" fill="#fff"/>
+ <text x="456" y="274" font-size="10" fill="#6B7594">Replies</text><text x="456" y="296" font-size="18" font-weight="800" fill="#0A1A3F">▲ more</text></g>
+<g filter="url(#sh)"><rect x="430" y="110" width="120" height="50" rx="25" fill="url(#g)"/><text x="490" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Broadcast ✓</text></g>
+</svg>
