@@ -5,7 +5,7 @@ window.GT_CONFIG = {
   // 1) Google Apps Script "Web app URL" (README → Step 2).
   //    Sends every enquiry to your EMAIL + WHATSAPP + Google Sheet.
   //    Example: "https://script.google.com/macros/s/AKfycb..../exec"
-  FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbyJqS3jd2kYcH351kwi6wobGi-35cn377qSbcRSfNR4O5QKvUo8dyBfM0xC7ktJIPJe/exec",
+  FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbxQ83n8C2j29qraCCcgjCLxJ0p9aP1M7Hr09cX44Hirbt593nKywKJGbv0VeQ6k_Zaj/exec",
 
   // 2) Backup: if FORM_ENDPOINT is empty, enquiries are emailed here
   //    (free FormSubmit.co service — confirm the activation email once).
