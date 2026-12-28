@@ -78,6 +78,21 @@
     } catch (e) {}
   }
 
+  /* ---------- Thank-you page: fire lead conversion once ---------- */
+  if (thanksName) {
+    try {
+      var pending = sessionStorage.getItem("gt_lead_pending");
+      if (pending) {
+        sessionStorage.removeItem("gt_lead_pending");
+        var lead = JSON.parse(pending);
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "generate_lead", lead_service: lead.service, lead_budget: lead.budget });
+        if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { service: lead.service });
+        if (typeof window.fbq === "function") window.fbq("track", "Lead");
+      }
+    } catch (e) {}
+  }
+
   /* ---------- Lead form ---------- */
   var form = document.getElementById("leadForm");
   if (!form) return;
@@ -177,10 +192,8 @@
 
     send(data)
       .then(function () {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: "generate_lead", lead_service: data.service, lead_budget: data.budget });
-        if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { service: data.service });
-        if (typeof window.fbq === "function") window.fbq("track", "Lead");
+        // Conversion fires on the thank-you page (avoids the redirect race).
+        try { sessionStorage.setItem("gt_lead_pending", JSON.stringify({ service: data.service, budget: data.budget })); } catch (e) {}
         form.reset();
         goToThankYou(data.name);
       })
@@ -188,8 +201,18 @@
         submitBtn.classList.remove("loading");
         submitBtn.querySelector(".btn-label").textContent = "Send My Enquiry";
         statusBox.className = "form-status error";
+        var waText = "Hi Grow Together, I'd like a free audit.\n" +
+          "Name: " + data.name + "\nPhone: " + data.phone + "\nEmail: " + data.email +
+          (data.business ? "\nBusiness: " + data.business : "") +
+          "\nService: " + data.service +
+          (data.budget ? "\nBudget: " + data.budget : "") +
+          (data.message ? "\nMessage: " + data.message : "");
+        var waLink = "https://wa.me/" + (CONFIG.WHATSAPP_NUMBER || "917016592217") +
+          "?text=" + encodeURIComponent(waText);
         statusBox.innerHTML = "Sorry, your enquiry could not be sent. Please check your internet and try again, " +
-          "or call us on <a href='tel:+917016592217'>+91 70165 92217</a>.";
+          "call us on <a href='tel:+917016592217'>+91 70165 92217</a>, or send it on WhatsApp instead:" +
+          "<br><a class='btn btn-whatsapp' style='margin-top:10px' href='" + waLink +
+          "' target='_blank' rel='noopener'>Send on WhatsApp</a>";
       });
   });
 
@@ -299,11 +322,9 @@
   var G = '<svg viewBox="0 0 24 24"><path fill="#4285F4" d="M21.6 12.2c0-.7-.06-1.4-.18-2.05H12v3.88h5.4a4.6 4.6 0 0 1-2 3.03v2.5h3.24c1.9-1.75 2.96-4.33 2.96-7.36z"/><path fill="#34A853" d="M12 22c2.7 0 4.98-.9 6.64-2.43l-3.24-2.5c-.9.6-2.05.96-3.4.96-2.6 0-4.82-1.76-5.6-4.13H3.06v2.6A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.06a10 10 0 0 0 0 9z"/><path fill="#EA4335" d="M12 5.98c1.47 0 2.8.5 3.84 1.5l2.88-2.88A9.7 9.7 0 0 0 12 2 10 10 0 0 0 3.06 7.5l3.34 2.6C7.18 7.74 9.4 5.98 12 5.98z"/></svg>';
   document.querySelectorAll("[data-reviews]").forEach(function (box) {
     if (!reviews.length) {
-      box.innerHTML = '<div class="rv-empty"><div class="g-badge">' + G + '</div><div class="rv-stars">★★★★★</div>' +
-        '<h3>Worked with Grow Together?</h3><p class="muted">Your feedback helps other businesses choose with confidence. ' +
-        'Share your experience on our Google Business Profile — it takes less than a minute.</p>' +
-        '<div class="rv-actions"><a class="btn btn-primary" href="' + esc(link) + '" target="_blank" rel="noopener">Review Us on Google</a>' +
-        '<a class="btn btn-ghost" href="' + esc(link) + '" target="_blank" rel="noopener">Read Our Reviews</a></div></div>';
+      box.innerHTML = '<div class="rv-empty"><div class="g-badge">' + G + '</div>' +
+        '<h3>Worked with Grow Together?</h3><p class="muted">Your review helps other Ahmedabad businesses find us.</p>' +
+        '<div class="rv-actions"><a class="btn btn-primary" href="' + esc(link) + '" target="_blank" rel="noopener">Review Us on Google</a></div></div>';
       return;
     }
     box.innerHTML = '<div class="rv-grid">' + reviews.map(function (r) {

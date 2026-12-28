@@ -179,6 +179,10 @@ svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-widt
 .plan:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
 .plan-level { font-size: .75rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .plan h3 { font-size: 1.5rem; margin-bottom: 20px; }
+.plan-price { font-size: 2rem; font-weight: 800; color: var(--ink); margin: -8px 0 18px; }
+.plan-price span { font-size: .95rem; font-weight: 500; color: var(--muted); }
+.plan-featured .plan-price { color: #fff; }
+.plan-featured .plan-price span { color: var(--cyan); }
 .plan ul { list-style: none; padding: 0; margin: 0 0 30px; flex: 1; }
 .plan li { padding: 9px 0 9px 32px; position: relative; border-bottom: 1px dashed var(--line); font-size: .95rem; }
 .plan li::before { content: ""; position: absolute; left: 0; top: 12px; width: 20px; height: 20px; border-radius: 50%; background: var(--grad); }
