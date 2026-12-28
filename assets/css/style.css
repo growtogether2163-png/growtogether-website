@@ -618,3 +618,15 @@ svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-widt
 @media (max-width: 640px) { .pf-grid, .rv-grid { grid-template-columns: 1fr; } }
 .rv-text { margin: 0; } .rv-card { margin: 0; }
 @media (max-width: 1180px) and (min-width: 901px) { .nav { gap: 18px; } .nav a:not(.btn) { font-size: .9rem; } .nav-cta { display: none; } }
+
+/* Hybrid starting prices (2026-12-28) */
+.plan-regular { font-size: .95rem; font-weight: 600; color: var(--muted); margin: -4px 0 2px; }
+.plan-regular s { opacity: .75; }
+.plan-featured .plan-regular { color: var(--cyan); }
+.plan-founding { font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--blue, #0B4DFF); margin: 0 0 6px; }
+.plan-featured .plan-founding { color: var(--cyan); }
+.price-note { text-align: center; color: var(--muted); font-size: .92rem; margin: 26px auto 0; max-width: 760px; }
+.starting-price { background: var(--navy); color: #fff; border-radius: 18px; padding: 26px 30px; margin: 0 0 10px; }
+.starting-price h3 { color: #fff; margin: 0 0 8px; font-size: 1.35rem; }
+.starting-price p { margin: 0; color: #C9D3F0; }
+.starting-price strong { color: var(--cyan); }
